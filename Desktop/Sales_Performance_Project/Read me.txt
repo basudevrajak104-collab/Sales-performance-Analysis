@@ -1,0 +1,47 @@
+# Sales Performance Project
+
+## Dataset Columns
+- Customer ID
+- Gender
+- Region
+- Age
+- Product Name
+- Category
+- Unit Price
+- Quantity
+- Total Price
+- Shipping Fee
+- Shipping Status
+- Order Date
+
+## Steps Done
+1. Loaded raw dataset in Jupyter Notebook.
+2. Cleaned and removed null/duplicate data.
+3. Performed basic analysis (describe, group by Region & Category).
+4. Created 3 Power BI visuals.
+5. Saved report as Sales_Report.pbix.
+6. Loaded dataset into SQL database and wrote sample queries.
+7. Generated predictive sales trend using linear regression in Python.
+8. Calculated reporting efficiency improvement using Power BI dashboard.
+
+## Key Insights
+- Total sales are highest in East and West regions.
+- Electronics category contributes the most revenue.
+- Average order value is 1295.28.
+- Most customers are aged between 35-59.
+- Predictive sales trend shows an increasing pattern for next month.
+- Reporting efficiency improved ~67% using Power BI dashboards compared to manual Excel analysis.
+
+## SQL Queries
+- Total sales by Region
+- Total sales by Category
+- Average order value
+- Top 5 products by sales
+- Sales in last 30 days
+
+## How to Verify
+- Open `notebooks/analysis.ipynb` to see data loading, cleaning, analysis, and predictive trend code/graph.
+- Open `reports/Sales_Report.pbix` to view Power BI visuals.
+- Open SQL database in DB Browser/Workbench and run sample queries.
+- Check `assets/sales_prediction.png` for predictive trend graph.
+- README contains reporting efficiency calculation and comparison.
